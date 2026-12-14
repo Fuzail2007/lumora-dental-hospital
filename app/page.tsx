@@ -686,7 +686,7 @@ export default function Home() {
   </div>
 
   <div className="footer-bottom">
-    <span>© {new Date().getFullYear()} Lumora Dental Hospital.</span>
+    <span>© 2026 Lumora Dental Hospital.</span>
     <span>· All rights reserved.</span>
   </div>
 </footer>
